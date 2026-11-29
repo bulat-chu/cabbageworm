@@ -34,15 +34,16 @@
 
 3. Нижняя половина ноутбука [часть 1](https://github.com/bulat-chu/cabbageworm/blob/main/story/base1.md), [часть 2.](https://github.com/bulat-chu/cabbageworm/blob/main/story/base2.md).
 
-5. [WACOM EMR](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/SU-1208E-01X.md)
+5. [WACOM EMR, All connections description in the ESP32-S3 firmware file](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/code/wacom_tp_SU5E-12W13AS-X07_ESP32_S3_SuperMini.ino)
+[Pinout of the EMR digitizer](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/images/pinout.png)
 
-6. [USB-адаптер клавиатуры](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter).
+7. [USB-адаптер клавиатуры](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter).
 
-7. [Подключение сканера отпечатка пальцев.](https://github.com/bulat-chu/cabbageworm/blob/main/other/fingerprint.md)
+8. [Подключение сканера отпечатка пальцев.](https://github.com/bulat-chu/cabbageworm/blob/main/other/fingerprint.md)
 
-8. [Ещё один адаптер - между коннектором клавиатуры framework и остальными устройствами](https://github.com/bulat-chu/framework-input-connector-usb-hub).
+9. [Ещё один адаптер - между коннектором клавиатуры framework и остальными устройствами](https://github.com/bulat-chu/framework-input-connector-usb-hub).
 
-9. Touchpad - ещё не реализована поддержка (а нужен ли он вообще?)
+10. Touchpad - ещё не реализована поддержка (а нужен ли он вообще?)
 
 
 ---
