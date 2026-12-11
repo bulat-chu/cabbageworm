@@ -4,38 +4,40 @@
 
 Их 2 вида, но почему-то попадается в продаже только одна - CLAA121FP01, а вот G121UAN01.0 какая-то экзотика.
 
-"Тааак, а как быть с тачпанелью?" спросите вы. И весьма справедливо. 
+Пересадка тачпанели не представляет труда ведь, правда? Отклеить и приклеить, да?
 
-Я просто возьму старую панель, отклею её и приклею к новому дисплею. Что же касается подключения - до этого я занимался проектом X60T и [подключал](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/SU-1208E-01X.md) её тачпанель к USB с помощью ESP32-S3 SuperMini. Тут всё аналогично.
+<img width="500" height="432" alt="image" src="https://github.com/user-attachments/assets/a5e44d6d-7049-46bf-834f-2680132cfea4" />
+
+Что же касается подключения - до этого я занимался проектом X60T и [подключал](https://github.com/bulat-chu/WACOM-ThinkPad-Digitizer/blob/main/SU-1208E-01X.md) его тачпанель к USB с помощью ESP32-S3 SuperMini. Тут всё аналогично.
 
 <img width="1715" height="1098" alt="IMG_20260921_102257_1_1" src="https://github.com/user-attachments/assets/85a62d07-b1c6-4f65-aab6-781372e2b21d" />
 
-"А работать-то она будет?" - Тоже верно. Я тоже волновался о сей проблеме. Однако, всё обошлось, на задней части панели не фольга, а просто зеркальная пластиковая плёнка из-за чего тачпанель корректно воспринимает стилус. Но, есть пара "но". И они заключаются в следующем:
- - нужно аккуратно отклеить плату управления ЖК панелью и под неё уже клеить тачпанель;
- - всё заработало корректно, но есть участки, где чувствительность слаба (они рядом с краями дисплея, там где металлические рамки самой матрицы, но с этим ничего не поделать).
+"А работать-то она будет?" - Я тоже волновался о сей проблеме. Однако, всё обошлось, на задней части панели не фольга, а просто зеркальная пластиковая плёнка из-за чего тачпанель корректно воспринимает стилус. Но, есть пара "но". И они заключаются в следующем:
+ - нужно аккуратно отклеить плату управления ЖК панелью и под неё уже пихать EMR-сенсор тачпанели;
+ - всё заработало корректно, но есть участки, где чувствительность слаба (они рядом с краями дисплея, там где металлические рамки матрицы, но с этим ничего не поделать).
 
 "Работает ли дисплей вообще с Framework?" - Тут я тестил с переходником 40pin -> 30pin, заработало без проблем.
 
-<img width="2048" height="1536" alt="IMG_20260824_193649" src="https://github.com/user-attachments/assets/dac21135-027c-4feb-8e00-caff54802a2a" />
+<img width="1024" height="768" alt="IMG_20260824_193649" src="https://github.com/user-attachments/assets/dac21135-027c-4feb-8e00-caff54802a2a" />
 
-<img width="2048" height="1536" alt="IMG_20260824_205842" src="https://github.com/user-attachments/assets/9d1f50cf-3260-4e4b-a569-e75795172dee" />
+<img width="1024" height="768" alt="IMG_20260824_205842" src="https://github.com/user-attachments/assets/9d1f50cf-3260-4e4b-a569-e75795172dee" />
 
 С электрической совместимостью дисплея и тача разобрались. А для того чтобы всё стояло на месте и не болталось, всё же пришлось пошаманить и сделать вставку между дисплеем и задней крышкой (spacer.stp), предварительно подложив порлонку.
 
-<img width="2958" height="2279" alt="IMG_20260921_102857_1" src="https://github.com/user-attachments/assets/5ae363c3-53ea-4350-bb14-2b86ad0bd3d2" />
+<img width="986" height="760" alt="IMG_20260921_102857_1" src="https://github.com/user-attachments/assets/5ae363c3-53ea-4350-bb14-2b86ad0bd3d2" />
 
 
-<img width="1565" height="987" alt="IMG_20260921_103205_1_1" src="https://github.com/user-attachments/assets/835d38de-026b-46a9-a903-f6586baa4993" />
+<img width="1043" height="658" alt="IMG_20260921_103205_1_1" src="https://github.com/user-attachments/assets/835d38de-026b-46a9-a903-f6586baa4993" />
 
 ---
 
 Переносимся на пару месяцев позже и ставим камеру с кабелем.
 
-<img width="2048" height="1536" alt="IMG_20261115_170728" src="https://github.com/user-attachments/assets/7c0ca7d7-328f-4c0f-8214-4504c6ef19e8" />
+<img width="1024" height="768" alt="IMG_20261115_170728" src="https://github.com/user-attachments/assets/7c0ca7d7-328f-4c0f-8214-4504c6ef19e8" />
 
 Для установки камеры нужно распечатать на 3д принтере пару-тройку стоек и приклеить их, предварительно подогнав их расположение под отверстие камеры на B-Shell. 
 
-<img width="2048" height="1536" alt="IMG_20261115_170830" src="https://github.com/user-attachments/assets/9af30257-36f5-4fad-b2f7-927546bf4cfa" />
+<img width="1024" height="768" alt="IMG_20261115_170830" src="https://github.com/user-attachments/assets/9af30257-36f5-4fad-b2f7-927546bf4cfa" />
 
 После всего этого ставим камеру, проверяем и отмечаем место, где будет шлейф. То место и подпиливаем, чтобы сам шлейф туда и поместился.
 
@@ -59,10 +61,10 @@
 
 Теперь подключаем кабели, выводим их и закрываем.
 
-<img width="1851" height="1536" alt="IMG_20261115_170639_1" src="https://github.com/user-attachments/assets/9b760d5b-bc5a-48b8-a5b5-64fd3fa73866" />
+<img width="926" height="768" alt="IMG_20261115_170639_1" src="https://github.com/user-attachments/assets/9b760d5b-bc5a-48b8-a5b5-64fd3fa73866" />
 
 
-<img width="1802" height="1480" alt="IMG_20261115_172352_1" src="https://github.com/user-attachments/assets/0fa5ff41-9e15-4879-beaf-6b026bce7ef0" />
+<img width="901" height="740" alt="IMG_20261115_172352_1" src="https://github.com/user-attachments/assets/0fa5ff41-9e15-4879-beaf-6b026bce7ef0" />
 
 ---
 
