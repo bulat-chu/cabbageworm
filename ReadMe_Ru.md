@@ -38,8 +38,7 @@
 
 3. [Нижняя половина ноутбука](https://github.com/bulat-chu/cabbageworm/blob/main/story/base2_Ru.md).
 
-5. [WACOM EMR, All connections description in the ESP32-S3 firmware file](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/code/wacom_tp_SU5E-12W13AS-X07_ESP32_S3_SuperMini.ino)
-[Pinout of the EMR digitizer](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/images/pinout.png)
+5. [WACOM EMR, простая инструкция подключения к ESP32-S3 Super Mini](https://github.com/bulat-chu/WACOM-ThinkPad-Digitizer/blob/main/Other-Digitizers.md) 
 
 7. [USB-адаптер клавиатуры](https://github.com/bulat-chu/Thinkpad-X6x-X20x-keyboard-USB-Adapter).
 
