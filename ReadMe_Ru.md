@@ -30,9 +30,9 @@
 </br>
 Техническая реализация:
 
-2. [Верхняя половина ноутбука.](https://github.com/bulat-chu/cabbageworm/blob/main/story/lid.md)
+2. [Верхняя половина ноутбука.](https://github.com/bulat-chu/cabbageworm/blob/main/story/lid_Ru.md)
 
-3. Нижняя половина ноутбука [часть 1](https://github.com/bulat-chu/cabbageworm/blob/main/story/base1.md), [часть 2.](https://github.com/bulat-chu/cabbageworm/blob/main/story/base2.md).
+3. [Нижняя половина ноутбука](https://github.com/bulat-chu/cabbageworm/blob/main/story/base2_Ru.md).
 
 5. [WACOM EMR, All connections description in the ESP32-S3 firmware file](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/code/wacom_tp_SU5E-12W13AS-X07_ESP32_S3_SuperMini.ino)
 [Pinout of the EMR digitizer](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/images/pinout.png)
