@@ -19,10 +19,10 @@ With this thoughts in my mind and with the old X201 Tablet on my hands I started
 
 [Youtube](https://www.youtube.com/shorts/zq35p_1nrDo).
 
-<img width="768" height="955" alt="IMG_20261120_223326_1" src="https://github.com/user-attachments/assets/a638f56b-f230-44c9-b3fc-0281acac983b" />
+<img width="540" src="https://github.com/user-attachments/assets/a638f56b-f230-44c9-b3fc-0281acac983b" />
 
 
-<img width="796" height="859" alt="IMG_20261115_185300_1" src="https://github.com/user-attachments/assets/2a03ee56-55ef-44c3-8ce2-7206b83fad30" />
+<img width="540" src="https://github.com/user-attachments/assets/2a03ee56-55ef-44c3-8ce2-7206b83fad30" />
 
 
 - - -
@@ -36,7 +36,7 @@ Technical implementation:
 
 2. [Lid.](https://github.com/bulat-chu/cabbageworm/blob/main/story/lid.md)
 
-3. Bottom case [часть 1](https://github.com/bulat-chu/cabbageworm/blob/main/story/base1.md), [часть 2.](https://github.com/bulat-chu/cabbageworm/blob/main/story/base2.md).
+3. [Bottom case](https://github.com/bulat-chu/cabbageworm/blob/main/story/base2.md).
 
 5. [WACOM EMR, All connections description in the ESP32-S3 firmware file](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/code/wacom_tp_SU5E-12W13AS-X07_ESP32_S3_SuperMini.ino)
 [Pinout of the EMR digitizer](https://github.com/bulat-chu/WACOM-ThinkPad-X60T-Digitizer/blob/main/images/pinout.png)
