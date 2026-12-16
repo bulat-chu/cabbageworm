@@ -28,7 +28,7 @@
 - - -
 Философия данного проекта - оставить по максимуму оригинальные комплектующие и функционал X200 / X201 T.
 
-1. [Требования к проекту.](https://github.com/bulat-chu/cabbageworm/blob/main/story/requirements.md)
+1. [Требования к проекту.](https://github.com/bulat-chu/cabbageworm/blob/main/story/requirements_Ru.md)
 </br>
 </br>
 </br>
