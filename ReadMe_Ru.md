@@ -1,3 +1,7 @@
+<p align="left">
+    <a>Русский</a> | <a href=https://github.com/bulat-chu/cabbageworm/blob/main/README.md>English</a>
+</p>
+
 ## FramePad X201 Tablet (ThinkPad X201 Tablet + Framework 13) ##
 
 ---
