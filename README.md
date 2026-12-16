@@ -34,7 +34,7 @@ The main ideology behind this project is to preserve as many of the original X20
 </br>
 Technical implementation:
 
-2. [Lid.](https://github.com/bulat-chu/cabbageworm/blob/main/story/lid.md)
+2. WIP! [Lid.](https://github.com/bulat-chu/cabbageworm/blob/main/story/lid.md)
 
 3. [Bottom case](https://github.com/bulat-chu/cabbageworm/blob/main/story/base2.md).
 
