@@ -46,9 +46,9 @@ Technical implementation:
 
 9. [Another adapter for Framework motherboard input connector](https://github.com/bulat-chu/framework-input-connector-usb-hub).
 
-10. Touchpad - (in process)
+10. [Touchpad](https://github.com/bulat-chu/zmk-old-ps2-synaptics-touchpad/). Implemented as a module for ZMK.
 
-11. Status LEDs (in process).
+11. [LED status indicators](https://github.com/bulat-chu/zmk-X201T-statusbar). Implemented as a module for ZMK.
 
 ---
 
