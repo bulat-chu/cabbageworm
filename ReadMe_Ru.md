@@ -17,12 +17,10 @@
 
 Именно с этой мыслю я начал свой проект по модернизации старого X201 Tablet.
 
-[Видео](https://www.youtube.com/watch?v=hsHl0D_aVGE).
+#### [Видео](https://www.youtube.com/watch?v=hsHl0D_aVGE).
 
-[![](http://img.youtube.com/vi/hsHl0D_aVGE/0.jpg)](https://www.youtube.com/watch?v=hsHl0D_aVGE "")
 
 <img width="540" src="https://github.com/user-attachments/assets/a638f56b-f230-44c9-b3fc-0281acac983b" />
-
 
 <img width="540" src="https://github.com/user-attachments/assets/2a03ee56-55ef-44c3-8ce2-7206b83fad30" />
 
