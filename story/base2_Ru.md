@@ -36,10 +36,13 @@
 
 <img width="540" src="https://github.com/user-attachments/assets/a2627e28-004d-461c-a938-906070dd46ff" />
 
+<img width="540" src="https://github.com/user-attachments/assets/0f4ee02c-e2b0-4de9-a36f-d1843ec04258" />
+
+<img width="540" src="https://github.com/user-attachments/assets/b386e9ff-afb5-4705-95b8-f5cc17893a64" />
+
 
 ---
 План дальнейший:
 
 1. Сделать новые корпуса для карт-расширения.
-2. Сдлеать дополнительный крепёж для palmrest.
-3. Распечатать фиксаторы карт-расширения.
+2. Распечатать фиксаторы карт-расширения.
