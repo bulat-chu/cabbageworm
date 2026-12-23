@@ -48,7 +48,7 @@
 
 10. [Touchpad](https://github.com/bulat-chu/zmk-old-ps2-synaptics-touchpad). Сделан как модуль для ZMK. 
 
-11. [Светодиодние индикаторы состояния](https://github.com/bulat-chu/zmk-X201T-statusbar). Сделан как модуль для ZMK.
+11. [Светодиодние индикаторы состояния](https://github.com/bulat-chu/zmk-X201T-statusbar). Сделан как модуль для ZMK. К сожалению, работает только после запуска ОС, т.к. данные о состоянии устройства получаются из ядра ОС.
 
 ---
 
