@@ -2,7 +2,7 @@
     <a>English</a> | <a href=https://github.com/bulat-chu/cabbageworm/blob/main/ReadMe_Ru.md>Русский</a>
 </p>
 
-## WIP!   FramePad X201 Tablet (ThinkPad X201 Tablet + Framework 13) ##
+## FramePad X201 Tablet (ThinkPad X201 Tablet + Framework 13) ##
 
 ---
 Disclaimer.
@@ -17,7 +17,7 @@ And then there are old ThinkPad laptops, which can keep working almost forever c
 
 With this thoughts in my mind and with the old X201 Tablet on my hands I started my project.
 
-[Youtube](https://www.youtube.com/shorts/zq35p_1nrDo).
+[Youtube](https://www.youtube.com/watch?v=hsHl0D_aVGE).
 
 <img width="540" src="https://github.com/user-attachments/assets/a638f56b-f230-44c9-b3fc-0281acac983b" />
 
@@ -34,7 +34,7 @@ The main ideology behind this project is to preserve as many of the original X20
 </br>
 Technical implementation:
 
-2. WIP! [Lid.](https://github.com/bulat-chu/cabbageworm/blob/main/story/lid.md)
+2. [Lid.](https://github.com/bulat-chu/cabbageworm/blob/main/story/lid.md)
 
 3. [Bottom case](https://github.com/bulat-chu/cabbageworm/blob/main/story/base2.md).
 
