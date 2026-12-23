@@ -48,7 +48,7 @@ Technical implementation:
 
 10. [Touchpad](https://github.com/bulat-chu/zmk-old-ps2-synaptics-touchpad/). Implemented as a module for ZMK.
 
-11. [LED status indicators](https://github.com/bulat-chu/zmk-X201T-statusbar). Implemented as a module for ZMK.
+11. [LED status indicators](https://github.com/bulat-chu/zmk-X201T-statusbar). Implemented as a module for ZMK. Unfortunately, it only works properly after the OS has started.
 
 ---
 
