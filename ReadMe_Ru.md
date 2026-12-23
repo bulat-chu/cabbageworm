@@ -46,9 +46,9 @@
 
 9. [Ещё один адаптер - между коннектором клавиатуры framework и остальными устройствами](https://github.com/bulat-chu/framework-input-connector-usb-hub).
 
-10. Touchpad - ещё не реализована поддержка (В процессе)
+10. [Touchpad](https://github.com/bulat-chu/zmk-old-ps2-synaptics-touchpad). Сделан как модуль для ZMK. 
 
-11. Светодиодние индикаторы состояния (Ещё не начато).
+11. [Светодиодние индикаторы состояния](https://github.com/bulat-chu/zmk-X201T-statusbar). Сделан как модуль для ZMK.
 
 ---
 
