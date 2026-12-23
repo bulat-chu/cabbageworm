@@ -38,10 +38,13 @@ Additional insulating material is placed between the battery and the top of the 
 
 <img width="540" src="https://github.com/user-attachments/assets/a2627e28-004d-461c-a938-906070dd46ff" />
 
+<img width="540" src="https://github.com/user-attachments/assets/0f4ee02c-e2b0-4de9-a36f-d1843ec04258" />
+
+<img width="540" src="https://github.com/user-attachments/assets/b386e9ff-afb5-4705-95b8-f5cc17893a64" />
+
 ---
 
 ### What's next:
 
 1. Make new cases for the expansion cards.
-2. Make additional mounting points for the palmrest.
-3. Print retainers for the expansion cards.
+2. Print retainers for the expansion cards.
