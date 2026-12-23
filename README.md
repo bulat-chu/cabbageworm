@@ -17,7 +17,7 @@ And then there are old ThinkPad laptops, which can keep working almost forever c
 
 With this thoughts in my mind and with the old X201 Tablet on my hands I started my project.
 
-[Youtube](https://www.youtube.com/watch?v=hsHl0D_aVGE).
+[Youtube Demo](https://www.youtube.com/watch?v=hsHl0D_aVGE).
 
 <img width="540" src="https://github.com/user-attachments/assets/a638f56b-f230-44c9-b3fc-0281acac983b" />
 
