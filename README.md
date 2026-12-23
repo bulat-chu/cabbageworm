@@ -48,7 +48,7 @@ Technical implementation:
 
 10. Touchpad - (in process)
 
-11. Status LEDs (Ещё не начато).
+11. Status LEDs (in process).
 
 ---
 
