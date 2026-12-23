@@ -59,6 +59,10 @@
 
 <img width="540" src="https://github.com/user-attachments/assets/79183e67-a070-4569-84c2-75713c4fd6f0" />
 
+Более поздний вариант подключения сканера отпечатка пальцев.
+
+<img width="540" src="https://github.com/user-attachments/assets/9d1e6fcf-ed11-4e64-b54c-d2733482c75a" />
+
 Теперь подключаем кабели, выводим их и закрываем.
 
 <img width="540" src="https://github.com/user-attachments/assets/9b760d5b-bc5a-48b8-a5b5-64fd3fa73866" />
@@ -72,7 +76,6 @@
 
 Сделана она как модуль для ZMK и подключается через адаптер для клавиатуры (на нём же обработка событий и общение с ОС). Прошивка самой индикаторной панели модифицирована.
 
-<img width="540" src="https://github.com/user-attachments/assets/9d1e6fcf-ed11-4e64-b54c-d2733482c75a" />
 
 <img width="540" src="https://github.com/user-attachments/assets/c6c1a05e-2b67-4d02-835e-f9037ec8893e" />
 
