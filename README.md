@@ -53,6 +53,7 @@ Technical implementation:
 ---
 
 Block-scheme of adapters.
+
 <img width="360" src="https://github.com/user-attachments/assets/1094ddb9-0adc-4918-9946-702be0cba7cd" />
 
 
