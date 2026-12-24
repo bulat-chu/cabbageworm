@@ -52,6 +52,12 @@ Technical implementation:
 
 ---
 
+Block-scheme of adapters.
+<img width="360" src="https://github.com/user-attachments/assets/1094ddb9-0adc-4918-9946-702be0cba7cd" />
+
+
+---
+
 If you'd like to help support projects like this, you're very welcome to contact me on tg (hypruser) or visit the donations section (the heart button at the top).
 
 Cryptocurrency is probably the best option, but other methods are welcome too.
